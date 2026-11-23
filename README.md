@@ -193,6 +193,9 @@
   - [Qdrant Beginner Course](https://qdrant.tech/course/beginners/)
 * [Supabase](https://supabase.com/) - supabase.com
 * [Milvus](https://milvus.io/) - milvus.io
+* [Weaviate](https://weaviate.io/) - weaviate.io | Vector search, RAG, and Agentic AI - all in one open-source platform.
+
+
 
 ## HIM (Human Interaction Model)
 * [Griffin](https://x.com/tavus/status/2105704169009246248) - @tavus |  the first model to pass the video Turing test. 48% of people who talked to it live thought it was a real human (1 Oct 2026)
