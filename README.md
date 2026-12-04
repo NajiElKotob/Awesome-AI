@@ -226,6 +226,7 @@
 * [RAG vs. CAG: Solving Knowledge Gaps in AI Models 📺 ~16min](https://www.youtube.com/watch?v=HdafI0t3sEY) - IBM Technology
 * [Azure SQL DB - Retrieval Augmented Generation (RAG) with OpenAI](https://github.com/azure-samples/azure-sql-db-chatbot) - GitHub | Azure Samples
 * [Retrieval Augmented Generation with Groq API](https://groq.humain.ai/retrieval-augmented-generation-with-groq-api/) - humain.ai
+* [GraphRAG](https://microsoft.github.io/graphrag/) - microsoft.github.io
 
 ### CLaRa
 * [CLaRa](https://github.com/apple/ml-clara) - Apple | CLaRa: Bridging Retrieval and Generation with Continuous Latent Reasoning
