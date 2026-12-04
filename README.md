@@ -87,6 +87,7 @@
 * [NVIDIA-NeMo](https://github.com/NVIDIA-NeMo/Guardrails)
 
 ## Ontology 
+* [Is Ontology the AI Breakthrough That Actually Threatens Jobs 📺 ~12min](https://www.youtube.com/watch?v=upVkmKSH2Ds) - TechWithCorey
 
 -----
 
