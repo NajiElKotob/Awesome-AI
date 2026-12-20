@@ -187,6 +187,7 @@
 * [Ollama](https://ollama.com/) - ollama.com
 * [LM Studio](https://lmstudio.ai/) - lmstudio.ai
 * [llama.cpp](https://llama.app/) - llama.app
+* [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Vector databases
 * [Azure AI Search](https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search?tabs=indexing%2Cquickstarts) - microsoft.com
