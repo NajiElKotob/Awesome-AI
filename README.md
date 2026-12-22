@@ -120,6 +120,7 @@
 * [LLM Sampling Simulator](https://vibeengines.com/tools/llm-sampling-simulator) - vibeengines.com
 * [Aether Simulation Labs](https://aethersimlabs.com/simulations/) - aethersimlabs.com
 * [AI API Cost Calculator](https://unrevoke.com/tools/ai-cost-calculator/) - unrevoke.com
+* [LLM Cost Calculator](https://aimodelcomparison.net/llm-cost-calculator) - aimodelcomparison.net | Cross-model monthly workload cost simulator with prompt caching, 50% batch pricing, long-context tiers, and JSON/CSV export
 * [Embedding Projector](https://projector.tensorflow.org/) - tensorflow.org
 
 -----
