@@ -48,6 +48,7 @@
   
 #### Misc
 * [Claude Code Marketplaces](https://claudemarketplaces.com/) - claudemarketplaces.com
+* [Research \ Anthropic](https://www.anthropic.com/research) - anthropic.com
 * [Claude API Pricing Calculator](https://invertedstone.com/calculators/claude-pricing) - invertedstone.com
 
 ### Gemini (Google)
