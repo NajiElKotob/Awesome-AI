@@ -59,6 +59,7 @@
 ### Copilot (Microsoft)
 * [Copilot and AI agents](https://www.microsoft.com/en-us/microsoft-copilot/copilot-101/copilot-ai-agents) - microsoft.com
 * [I Spent 6 Months Learning CoPilot & AI Agents — Here's EVERYTHING You Need To Know](https://www.youtube.com/watch?v=_sRzTB9CIxQ) - Prof. Ryan Ahmed
+* [Copilot scenario library](https://adoption.microsoft.com/en-us/scenario-library/?utm_source=najielkotob) - adoption.microsoft.com
 
 ### MAI
 * [MAI Playground](https://playground.microsoft.ai/) - microsoft.ai
