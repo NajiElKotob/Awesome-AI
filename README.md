@@ -63,6 +63,8 @@
 * [Write a great prompt in Microsoft Copilot](https://support.microsoft.com/en-us/microsoft-365-copilot/write-a-great-prompt-in-microsoft-365-copilot?utm_source=najielkotob)
 * [What Copilot license do I have](https://support.microsoft.com/en-us/microsoft-365-copilot/what-copilot-license-do-i-have?utm_source=najielkotob)
 
+
+
 ### MAI
 * [MAI Playground](https://playground.microsoft.ai/) - microsoft.ai
   
@@ -262,6 +264,8 @@
   - [AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners?tab=readme-ov-file)
   - [The Slither Slam 🎮](https://vscodeedu.com/courses/fc4e65f6-17dd-4ce9-8b66-7dd7832e72e6)
   - [Azure AI - Shows and events](https://learn.microsoft.com/en-us/shows/browse?filter-products=ai&products=content-safety%2Cai-services%2Cazure-openai)
+  - [AI Skills Navigator](https://aiskillsnavigator.microsoft.com/) - Start fresh with hand-crafted, interest-based skilling playlists
+
 * Microsoft Learn
   - [Understand data concepts](https://learn.microsoft.com/en-us/training/paths/understand-data-concepts/)
   - [AI Fluency](https://learn.microsoft.com/en-us/training/paths/ai-fluency/)
