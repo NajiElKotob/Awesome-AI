@@ -61,6 +61,7 @@
 * [I Spent 6 Months Learning CoPilot & AI Agents — Here's EVERYTHING You Need To Know](https://www.youtube.com/watch?v=_sRzTB9CIxQ) - Prof. Ryan Ahmed
 * [Copilot scenario library](https://adoption.microsoft.com/en-us/scenario-library/?utm_source=najielkotob) - adoption.microsoft.com
 * [Write a great prompt in Microsoft Copilot](https://support.microsoft.com/en-us/microsoft-365-copilot/write-a-great-prompt-in-microsoft-365-copilot?utm_source=najielkotob)
+* [What Copilot license do I have](https://support.microsoft.com/en-us/microsoft-365-copilot/what-copilot-license-do-i-have?utm_source=najielkotob)
 
 ### MAI
 * [MAI Playground](https://playground.microsoft.ai/) - microsoft.ai
